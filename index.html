@@ -16,7 +16,7 @@ const items=[['☕','اسپرسو',85,'c'],['🥛','لاته',130,'c'],['🍫','
 function draw(c){g.innerHTML=items.filter(i=>c=='all'||i[3]==c).map(i=>`<div class="card"><i>${i[0]}</i><h3>${i[1]}</h3><p>${fa(i[2])} هزار تومان</p><button data-p="${i[2]}">افزودن</button></div>`).join('')}
 function total(){sum.textContent=n?`${fa(n)} مورد، جمع: ${fa(t)} هزار تومان`:'سبد سفارش خالی است'}
 document.onclick=e=>{const d=e.target.dataset;if(d.c){document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b==e.target));draw(d.c)}if(d.p){n++;t+=+d.p;total()}if(e.target.id=='clr'){n=t=0;total()}};draw('all');
-</script></body></html>
+</script></body> </html>
 
 
 
